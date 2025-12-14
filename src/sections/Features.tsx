@@ -66,7 +66,7 @@ const FeatureTab = (props: (typeof tabs)[number] & ComponentPropsWithoutRef<'div
     <motion.div
       whileHover={{ scale: 1.05 }}
       whileTap={{ scale: 0.95 }}
-      className="border border-gray-200 dark:border-white/15 flex p-2.5 rounded-xl gap-2.5 items-center lg:flex-1 relative cursor-pointer bg-white dark:bg-transparent"
+      className="border border-gray-300 dark:border-white/15 flex p-2.5 rounded-xl gap-2.5 items-center lg:flex-1 relative cursor-pointer bg-white dark:bg-transparent shadow-md hover:shadow-lg transition-shadow"
       ref={tabRef}
       onClick={props.onClick}
     >
@@ -78,12 +78,12 @@ const FeatureTab = (props: (typeof tabs)[number] & ComponentPropsWithoutRef<'div
           style={{
             maskImage: maskImage,
           }}
-          className="absolute inset-0 -m-px border border-[#FF863B] rounded-xl"
+          className="absolute inset-0 -m-px border-2 border-[#FF863B] rounded-xl shadow-lg"
         />
       )}
       <motion.div
         whileHover={{ rotate: 10 }}
-        className="h-12 w-12 border border-gray-200 dark:border-white/15 rounded-lg inline-flex items-center justify-center bg-gray-50 dark:bg-white/5"
+        className="h-12 w-12 border border-gray-300 dark:border-white/15 rounded-lg inline-flex items-center justify-center bg-gradient-to-br from-orange-50 to-white dark:from-white/5 dark:to-transparent shadow-sm"
       >
         <IconComponent className="h-5 w-5 text-gray-700 dark:text-white/70" />
       </motion.div>

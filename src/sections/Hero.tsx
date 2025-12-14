@@ -16,7 +16,7 @@ export const Hero = () => {
   return (
     <motion.section
       ref={sectionRef}
-      className="h-[492px] md:h-[800px] flex items-center overflow-hidden relative [mask-image:linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)] w-full"
+      className="h-[492px] md:h-[800px] flex items-center overflow-hidden relative [mask-image:linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)] w-full bg-gradient-to-b from-orange-50/30 via-white to-orange-50/20 dark:from-transparent dark:via-transparent dark:to-transparent"
       style={{
         backgroundImage: `url(${StarsBg.src})`,
         backgroundPositionY: backgroundPositionY,
@@ -30,9 +30,9 @@ export const Hero = () => {
         duration: 120,
       }}
     >
-      <div className="absolute inset-0 bg-[radial-gradient(90%_300%_at_50%_50%,rgba(255,134,59,0.2)_0%,transparent_50%)]"></div>
-      <div className="absolute inset-0 bg-[radial-gradient(60%_60%_at_50%_0%,rgba(255,134,59,0.15)_0%,transparent_60%)]"></div>
-      <div className="absolute inset-0 bg-[radial-gradient(40%_40%_at_50%_100%,rgba(255,134,59,0.1)_0%,transparent_70%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(90%_300%_at_50%_50%,rgba(255,134,59,0.25)_0%,transparent_50%)] dark:bg-[radial-gradient(90%_300%_at_50%_50%,rgba(255,134,59,0.2)_0%,transparent_50%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(60%_60%_at_50%_0%,rgba(255,134,59,0.2)_0%,transparent_60%)] dark:bg-[radial-gradient(60%_60%_at_50%_0%,rgba(255,134,59,0.15)_0%,transparent_60%)]"></div>
+      <div className="absolute inset-0 bg-[radial-gradient(40%_40%_at_50%_100%,rgba(255,134,59,0.15)_0%,transparent_70%)] dark:bg-[radial-gradient(40%_40%_at_50%_100%,rgba(255,134,59,0.1)_0%,transparent_70%)]"></div>
 
       {/* Ring 1  */}
       <motion.div
@@ -48,12 +48,12 @@ export const Hero = () => {
           duration: 60,
           ease: 'linear',
         }}
-        className="absolute h-[244px] w-[244px] md:h-[680px] md:w-[680px] border border-gray-400 dark:border-white/40 rounded-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+        className="absolute h-[244px] w-[244px] md:h-[680px] md:w-[680px] border border-orange-300/60 dark:border-white/40 rounded-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 shadow-lg"
       >
-        <div className="absolute h-3 w-3 left-0 bg-gray-600 dark:bg-white/50 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-        <div className="absolute h-3 w-3 left-1/2 bg-gray-600 dark:bg-white/50 rounded-full top-0 -translate-x-1/2 -translate-y-1/2"></div>
-        <div className="absolute h-6 w-6 left-full border border-gray-400 dark:border-white/40 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2 inline-flex items-center justify-center">
-          <div className="h-3 w-3 bg-gray-600 dark:bg-white/50 rounded-full"></div>
+        <div className="absolute h-3 w-3 left-0 bg-orange-500 dark:bg-white/50 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2 shadow-md"></div>
+        <div className="absolute h-3 w-3 left-1/2 bg-orange-500 dark:bg-white/50 rounded-full top-0 -translate-x-1/2 -translate-y-1/2 shadow-md"></div>
+        <div className="absolute h-6 w-6 left-full border border-orange-300/60 dark:border-white/40 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2 inline-flex items-center justify-center shadow-lg">
+          <div className="h-3 w-3 bg-orange-500 dark:bg-white/50 rounded-full shadow-md"></div>
         </div>
       </motion.div>
       {/* End Ring 1 */}
@@ -90,10 +90,10 @@ export const Hero = () => {
           duration: 60,
           ease: 'linear',
         }}
-        className="absolute h-[644px] w-[644px] md:h-[1180px] md:w-[1180px] rounded-full border border-gray-500 dark:border-white/50 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
+        className="absolute h-[644px] w-[644px] md:h-[1180px] md:w-[1180px] rounded-full border border-orange-400/50 dark:border-white/50 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 shadow-lg"
       >
-        <div className="absolute h-3 w-3 left-0 bg-gray-600 dark:bg-white/50 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2"></div>
-        <div className="absolute h-3 w-3 left-full bg-gray-600 dark:bg-white/50 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2"></div>
+        <div className="absolute h-3 w-3 left-0 bg-orange-500 dark:bg-white/50 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2 shadow-md"></div>
+        <div className="absolute h-3 w-3 left-full bg-orange-500 dark:bg-white/50 rounded-full top-1/2 -translate-x-1/2 -translate-y-1/2 shadow-md"></div>
       </motion.div>
       {/* End Ring 3 */}
 

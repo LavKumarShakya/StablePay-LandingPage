@@ -39,10 +39,10 @@ export const Footer = () => {
   }
 
   return (
-    <footer className="bg-white dark:bg-black border-t border-gray-200 dark:border-white/15">
+    <footer className="bg-gradient-to-b from-white to-gray-50 dark:from-black dark:to-black border-t border-gray-300 dark:border-white/15">
       <div className="container px-4 py-8 md:py-12">
         {/* Main Footer Content */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 pb-8 border-b border-gray-200 dark:border-white/15">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 pb-8 border-b border-gray-300 dark:border-white/15">
           {/* Brand Section */}
           <div className="space-y-4">
             <div className="flex gap-2 items-center">
@@ -70,16 +70,16 @@ export const Footer = () => {
           <div>
             <h3 className="font-semibold text-gray-900 dark:text-white mb-4">Quick Links</h3>
             <nav className="flex flex-col gap-3">
-              <a href="#features" className="text-sm text-gray-600 dark:text-white/60 hover:text-gray-900 dark:hover:text-white transition">
+              <a href="#features" className="text-sm text-gray-600 dark:text-white/60 hover:text-[#FF863B] dark:hover:text-white transition-colors">
                 Features
               </a>
-              <a href="#" className="text-sm text-gray-600 dark:text-white/60 hover:text-gray-900 dark:hover:text-white transition">
+              <a href="#" className="text-sm text-gray-600 dark:text-white/60 hover:text-[#FF863B] dark:hover:text-white transition-colors">
                 Documentation
               </a>
-              <a href="#" className="text-sm text-gray-600 dark:text-white/60 hover:text-gray-900 dark:hover:text-white transition">
+              <a href="#" className="text-sm text-gray-600 dark:text-white/60 hover:text-[#FF863B] dark:hover:text-white transition-colors">
                 Blog
               </a>
-              <a href="https://github.com/DjedAlliance/StablePay-LandingPage" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-600 dark:text-white/60 hover:text-gray-900 dark:hover:text-white transition">
+              <a href="https://github.com/DjedAlliance/StablePay-LandingPage" target="_blank" rel="noopener noreferrer" className="text-sm text-gray-600 dark:text-white/60 hover:text-[#FF863B] dark:hover:text-white transition-colors">
                 GitHub
               </a>
             </nav>

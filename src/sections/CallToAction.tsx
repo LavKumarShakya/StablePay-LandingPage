@@ -46,11 +46,11 @@ export const CallToAction = () => {
   const maskImage = useMotionTemplate`radial-gradient(50% 50% at ${mouseX}px ${mouseY}px, black, transparent)`
 
   return (
-    <section ref={sectionRef} className="py-20 md:py-24 bg-white dark:bg-black">
+    <section ref={sectionRef} className="py-20 md:py-24 bg-gradient-to-b from-white via-orange-50/30 to-white dark:from-black dark:via-black dark:to-black">
       <div className="container">
         <motion.div
           ref={borderedDivRef}
-          className="border border-gray-200 dark:border-white/15 py-24 rounded-xl overflow-hidden relative group bg-white dark:bg-transparent"
+          className="border border-gray-300 dark:border-white/15 py-24 rounded-xl overflow-hidden relative group bg-white dark:bg-transparent shadow-xl"
           animate={{
             backgroundPositionX: startBg.width,
           }}
